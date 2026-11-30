@@ -6,6 +6,18 @@
     "image": "/images/InterTab.png"
   },
   {
+    "title": "UUBench: Understanding the Unspoken toward Full-Duplex Multimodal Interaction",
+    "authors": "Ye Pan, Chenfei Liao, Bin Ren, <strong>Hanqian Li</strong>, Haocong He, Jialei Chen, Jinlin He, Kunyu Peng, Mengyu Jin, Shijie Li, Wenqian Cui, Yuanqi Yao, Yuqian Fu, Kailong Ruan, Yuan Gao, Wei Wang, Xuming Hu, Irwin King, Nicu Sebe, Xu Zheng",
+    "venue": "arXiv preprint. 2611.30157",
+    "image": "https://arxiv.org/html/2611.30157v1/teaser-intent-gap.png",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2611.30157"
+      }
+    ]
+  },
+  {
     "title": "HyperG: Hypergraph-Enhanced LLMs for Structured Knowledge",
     "authors": "Sirui Huang*, <strong>Hanqian Li*</strong>, Yanggan Gu, Xuming Hu, Qing Li, Guandong Xu",
     "venue": "SIGIR 2025",
