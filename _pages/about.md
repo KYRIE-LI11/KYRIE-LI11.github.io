@@ -49,6 +49,11 @@ redirect_from:
 <h2>News</h2>
 <ul class="news-container">
   <li class="news-item">
+    <span class="news-date">[2026.12]</span>
+    Two papers have been accepted at
+    <a href="https://aaai.org/conference/aaai/aaai-27/" class="news-link">AAAI 2027</a>. 🎉
+  </li>
+  <li class="news-item">
     <span class="news-date">[2026.11]</span>
     VideoMark has been accepted at
     <a href="https://jmlr.org/tmlr/" class="news-link">TMLR</a>. 🎉

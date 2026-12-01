@@ -9,4 +9,5 @@ group :jekyll_plugins do
   gem 'webrick', '~> 1.8'
 end
 
-gem 'github-pages'
+# Pinned for local rendering with macOS system Ruby 2.6 (GitHub Pages builds with its own version)
+gem 'github-pages', '~> 221'
