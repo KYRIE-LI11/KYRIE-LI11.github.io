@@ -9,8 +9,11 @@ group :jekyll_plugins do
   gem 'webrick', '~> 1.8'
 end
 
-# Keep this unpinned: the Pages workflow (Ruby 3.3) needs the newest github-pages
-# (jekyll 3.10.x). Pinning ~> 221 downgrades jekyll to 3.9.0, which breaks the build.
-# For local preview on macOS system Ruby 2.6 use Gemfile.local instead:
-#   BUNDLE_GEMFILE=Gemfile.local bundle install && BUNDLE_GEMFILE=Gemfile.local bundle exec jekyll serve
-gem 'github-pages'
+# ---------------------------------------------------------------------------
+# This Gemfile is for LOCAL PREVIEW ONLY.
+# The live site is built by GitHub Pages' own Jekyll builder (Pages source =
+# "Deploy from a branch: main"), which ignores this file completely. That is why
+# the pin below is free to target the macOS system Ruby 2.6 and cannot break the
+# remote build. Local commands: bundle exec jekyll serve (see README.md).
+# ---------------------------------------------------------------------------
+gem 'github-pages', '~> 221'
