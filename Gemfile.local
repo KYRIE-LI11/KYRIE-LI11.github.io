@@ -1,0 +1,18 @@
+# Local-only Gemfile for previewing the site with macOS system Ruby 2.6.
+# GitHub Pages/CI uses ./Gemfile (unpinned, newest github-pages); do not commit the lock file.
+#
+#   BUNDLE_GEMFILE=Gemfile.local bundle install
+#   BUNDLE_GEMFILE=Gemfile.local bundle exec jekyll serve
+source 'https://rubygems.org'
+
+group :jekyll_plugins do
+  gem 'jekyll'
+  gem 'jekyll-feed'
+  gem 'jekyll-sitemap'
+  gem 'jekyll-redirect-from'
+  gem 'jemoji'
+  gem 'webrick', '~> 1.8'
+end
+
+# github-pages 221 is the last release installable on Ruby 2.6 (ships jekyll 3.9.0).
+gem 'github-pages', '~> 221'
